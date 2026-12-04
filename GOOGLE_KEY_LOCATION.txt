@@ -1,0 +1,25 @@
+GOOGLE GEMINI API KEY LOCATION
+
+1. Get a key from:
+   https://aistudio.google.com/apikey
+
+2. Run from the JARVIS project root:
+   setup-google.bat
+
+3. The script writes the key to:
+   backend\.env
+
+4. The environment variable is:
+   GEMINI_API_KEY=YOUR_KEY
+
+5. Keep the key ONLY in backend\.env.
+   Do NOT put it in frontend/.env, React code, GitHub, or chat.
+
+6. Default provider:
+   AI_PROVIDER=gemini
+
+7. Default model:
+   GEMINI_MODEL=gemini-3.7-flash
+
+8. Current web search:
+   AI_ENABLE_WEB_SEARCH=true

@@ -1,0 +1,15 @@
+JARVIS AI - START HERE
+
+1. npm install
+2. npm run install:all
+3. setup-google.bat
+4. check-google.bat
+5. npm run verify
+6. npm run verify:ui
+7. npm run dev
+8. Open http://127.0.0.1:5173
+
+Google key goes ONLY in backend\\.env as GEMINI_API_KEY.
+Provider is GEMINI by default.
+Backend: 127.0.0.1:5000
+Frontend: 127.0.0.1:5173

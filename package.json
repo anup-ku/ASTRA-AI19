@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-ai-complete",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix frontend install && npm --prefix backend install",
+    "dev": "node check-ports.mjs && concurrently -k -n BACKEND,FRONTEND \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start",
+    "verify": "node verify-project.mjs",
+    "verify:ui": "node verify-ui.mjs",
+    "check:ports": "node check-ports.mjs",
+    "verify:ai": "node verify-ai.mjs",
+    "run:windows": "RUN-JARVIS.bat",
+    "verify:google": "node verify-google.mjs",
+    "setup:google": "setup-google.bat",
+    "test:gemini": "node test-gemini.mjs",
+    "verify:ui-key": "node verify-ui-key.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
